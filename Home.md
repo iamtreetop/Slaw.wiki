@@ -28,7 +28,7 @@ We will need to:
 
 We think some of the technical challenges will come with how we set the backend for our channels, events, todos, and our live chat feature. The live chat feature will accompany events happening within a channel and have users be able to communicate with one another there.
 
-Researching more on Google Maps/EventBrite API might pose issues when we want to be able to create public channels for events happening near the area.
+Researching more on Google Maps/Active API might pose issues when we want to be able to create public channels for events happening near the area.
 
 Researching and developing how to implement a live chat feature.
 
@@ -43,7 +43,7 @@ Researching and developing how to implement a live chat feature.
 * Finish Out User Auth and design
 * Build out backend for channels
 * Build out frontend for channels
-* Research Google Maps Api/EventBrite
+* Research Google Maps Api/Active
 
 ## Day 2
 
@@ -56,18 +56,18 @@ Researching and developing how to implement a live chat feature.
 * Finish out Events and design
 * Build out backend for todo's
 * Build out frontend for todo's
-* Begin Google API/EventBrite Connection
+* Begin Google API/Active Connection
 
 ## Day 4
 
 * Finish out Todo's and design
-* Build out backend comments for event's
-* Build out frontend comments for event's
-* Connect Google API/EventBrite for public channels
+* Build out backend announcements for event's
+* Build out frontend announcements for event's
+* Connect Google API/Active for public channels
 
 ## Day 5
 
-* Automatic creation of public channels for events that are coming up for a given geo location
+* Implement Live Chat 
 
 ## Day 6
 
